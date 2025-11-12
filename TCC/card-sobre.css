@@ -1,0 +1,51 @@
+.sobre-card {
+    max-width: 700px;
+    margin: 50px auto 0 auto;
+    background: #fff3dc;
+    box-shadow: 0 8px 30px rgba(123, 15, 32, 0.12), 0 1.5px 8px #f59c0033;
+    border-radius: 24px;
+    padding: 32px 32px 28px 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2.5px solid #f59c00;
+    font-family: cursive;
+    color: #7b0f20;
+}
+
+.sobre-card-img {
+    width: 200px;
+    margin-bottom: 20px;
+}
+
+.sobre-card-content {
+    text-align: justify;
+}
+
+.sobre-card-content h2 {
+    color: #f59c00;
+    font-size: 2.1em;
+    margin-bottom: 12px;
+    font-family: cursive;
+}
+
+.sobre-card-content p {
+    font-size: 1.1em;
+    margin-bottom: 10px;
+    line-height: 1.7;
+    color: #7b0f20;
+}
+
+.sobre-card-content b {
+    color: #3aa176;
+}
+
+@media (max-width: 830px) {
+    .sobre-card {
+        max-width: 95vw;
+        padding: 18px 5vw;
+    }
+    .sobre-card-img {
+        width: 160px;
+    }
+}

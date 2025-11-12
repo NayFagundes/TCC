@@ -6,60 +6,259 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Consciência em Jogo</title>
     <link rel="stylesheet" href="index_erro.css">
+    <link rel="stylesheet" href="card-sobre.css">
 </head>
 
 <body>
 
+    <!-- Cabeçalho -->
+    <header>
+        <div class="logo-header">
+        <img src="img/logo.png" alt="Logo" style="height:80px; border-radius:50%;">
+        </div>
+
     <nav class="menu-principal">
         <ul>
-            <li><a href="index.html" class="sobre">Sobre</a></li>
-            <li><a href="#" class="quem">Quem Somos</a></li>
-            <li><a href="#" class="conte">Conte-nos</a></li>
+            <li><a href="#sobre" class="sobre">Sobre</a></li>
+            <li><a href="#criadoras" class="quem">Quem Somos</a></li>
+            <li><a href="#contato" class="contato">Contato</a></li>
             <li><a href="logar.html" class="acessar">Acessar</a></li>
         </ul>
-    </nav>
-
-    <div class="logo"> <img src="img/logo.png" width="80px" alt="logo"></div>
+    </nav>        
+    </header>
+    
 
     <div class="main-content">
         <div class="nometexto"> <img src="img/logotexto3.0.png" alt="logotexto"></div>
         <div class="play"> <a href="jogo.html"> <img src="img/play.png" alt="play"> </a> </div>
         <p>
-        <h2><br><br><br>
-        <img src="img/tituloSobreNossoJogo.png" alt="titulosobre"></h2>
-            Bem-vindo(a) ao Consciência em Jogo! 
-        Este jogo foi desenvolvido como parte de um Trabalho de Conclusão de Curso (TCC), com o objetivo de promover uma educação antirracista de forma lúdica e interativa.
-        Aqui, você vai se deparar com situações reais inspiradas em vivências escolares, onde precisará fazer escolhas que podem gerar diferentes consequências. 
-        Cada decisão influencia o rumo da narrativa e ajuda a refletir sobre valores como respeito, empatia e diversidade.
-        </p>
-        <p>
-           Além disso, suas respostas são registradas de forma anônima para que professores possam compreender melhor as percepções dos alunos e estimular debates em sala de aula.
-        Nosso objetivo é criar um espaço seguro para aprender, questionar e construir juntos uma sociedade mais justa e inclusiva.
-        Boa sorte nas suas escolhas e aproveite a experiência!
-        </p>
-    </div>
+        
+       
+    <h2 id="sobre"></h2>
+        <img class="sobre-card-img" src="img/tituloSobreNossoJogo.png" alt="titulosobre">
+        <!-- Cards adicionados a partir de card.html -->
+        <div class="container-center">
+            <div class="cards-info">
+                <div class="info-card" onclick="(function(c){c.classList.toggle('expanded');})(this)">
+                    <div class="info-title">O Projeto</div>
+                    <div class="info-desc">Nosso site nasceu como parte do TCC do curso técnico em Informática.</div>
+                    <span class="info-more">Com o objetivo de unir tecnologia e consciência social. Uma ideia que foi ganhando forma a cada linha de código e discussão sobre o mundo em que vivemos.</span>
+                </div>
+                <div class="info-card" onclick="(function(c){c.classList.toggle('expanded');})(this)">
+                    <div class="info-title">A Inspiração</div>
+                    <div class="info-desc">Tudo começou com nossa musa Sabrina Daniana da Rosa.</div>
+                    <span class="info-more">Que chamou atenção para a falta de recursos digitais voltados ao combate ao racismo nas escolas. A partir disso, decidimos criar algo que pudesse provocar reflexão e aprendizado.</span>
+                </div>
+                <div class="info-card" onclick="(function(c){c.classList.toggle('expanded');})(this)">
+                    <div class="info-title">A Conquista</div>
+                    <div class="info-desc">Com orientação de Sabrina Daniana da Rosa e Claiton Marques Corrêa.</div>
+                    <span class="info-more">O projeto cresceu e alcançou novos horizontes — sendo selecionado para a XVI MEPT do IFFar, uma Mostra de Educação Profissional e Tecnológica que celebra ideias transformadoras.</span>
+                </div>
+            </div>
+        </div>
 
-    <div class="creators">
+        <div id="criadoras" class="creators">
         <div class="creator-item">
-            <img src="img/criadoras.png" alt="">
+            <img src="img/criadoras.jpg" alt="">
     </div>
 
-<div class="feedback">
-    <h2>FEEDBACK</h2>
-    <div class="feedback-area">
-        <form action="salvar_feedback.php" method="POST">
-            <textarea name="mensagem" placeholder="Escreva aqui..." required></textarea>
-            <button type="submit">Enviar</button>
-        </form>
-    </div>
-</div>
 
-<footer class="rodape">  
+<footer id="contato" class="rodape">  
         <div class="logorodape"> <img src="img/rodapé.png"  alt="logo"></div>
         <div class="Instagram"> <a href="https://www.instagram.com/conscienciaemjogo/"> <img src="img/insta.png" alt=""> </a> </div>
 </footer>
 
 
 </body>
+<style>
+
+    body{
+        font-family: cursive;
+        color: #7b0f20;
+        font-size: 20px;
+        font-weight: bold;
+        margin: 0;
+        box-sizing: border-box;
+        overflow-x: hidden;
+    }
+
+    /* Cabeçalho */
+    header {
+        position: fixed;    /* Fixa no topo */
+        top: 0;
+        left: 0;
+        width: 100%;
+        background: #f59c00;
+        height: 110px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 20px;
+        color: white;
+        font-weight: bold;
+        box-sizing: border-box; /* Inclui padding/borda na largura */
+        border-bottom: 3px solid #7b0f20; /* Exemplo de borda */
+        z-index: 11;/* Garante que fique acima da sidebar e do conteúdo */
+    }
+
+    header .perfil {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 25px;
+    }
+
+    header .perfil i {
+        font-size: 50px;
+    }
+    .menu-principal {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%; /* Corrigido */
+        padding: 20px;
+        box-sizing: border-box; /* Inclui padding/borda na largura */
+    }
+
+    .menu-principal ul {
+        list-style: none;
+        /* Remove os marcadores de lista */
+        display: flex;
+        /* Coloca os itens na mesma linha */
+        justify-content: center;
+        /* Centraliza os itens do menu */
+        color: #ffffff;
+    }
+
+    .menu-principal li {
+        text-decoration-color: #7b0f20;
+        text-decoration-thickness: 1px;
+        margin: 0 30px;
+        /* Espaçamento entre os itens do menu */
+    }
+
+    .menu-principal a {
+        font-family: cursive;
+        text-decoration: none;
+        color: #ffffff;
+        font-weight: bold;
+        font-size: 25px;
+        transition: transform 0.3s ease;
+    }
+
+    .menu-principal .sobre:hover { color: #7b0f20;}
+    .menu-principal .quem:hover {color: #3aa176;}
+    .menu-principal .contato:hover {color: #0764a7;}
+    .menu-principal .acessar:hover {color: #bd3017;}
+
+    .nometexto {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 600px;
+    }
+
+    .play {
+        height: 5px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    .play img {
+        transition: transform 0.3s ease;
+    }
+
+    .play img:hover {
+        transform: scale(1.1);
+    }
+
+    
+    /* --- estilos dos cards  --- */
+    .sobre-card-img{
+        display: block;
+        margin-top: 150px;
+        margin-bottom: 40px;
+        margin-left: 150px;
+        width: 600px;
+        height: auto;
+    }
+    .container-center {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 40px 0; /* espaçamento reduzido */
+        box-sizing: border-box;
+    }
+    .cards-info {
+        display: flex;
+        gap: 32px;
+        justify-content: center;
+        align-items: stretch;
+    }
+    .info-card {
+        background: #f59c00 100%;
+        border-radius: 18px;
+        border: 3px solid #7b0f20;
+        width: 260px;
+        min-height: 220px;
+        height: 220px;
+        padding: 24px 24px;
+        text-align: left;
+        position: relative;
+        cursor: pointer;
+        transition: width .45s cubic-bezier(.77,0,.18,1), background .3s, box-shadow .2s, transform .2s;
+        overflow: hidden;
+    }
+    .info-card:hover { transform: translateY(-8px) scale(1.04); }
+    .info-card.expanded { width: 370px; z-index: 2; min-height: 220px; height: 220px; }
+    .info-title { font-size: 1.2rem; font-weight: bold; margin-bottom: 8px; color: #ffffff; letter-spacing: 0.5px; text-shadow: 0 1px 0 #fffccc; pointer-events: none; }
+    .info-desc { font-size: 1.01rem; color: #ffffff; margin-bottom: 8px; transition: color .3s; pointer-events: none; }
+    .info-more { opacity: 0; max-width: 0; display: inline-block; vertical-align: top; margin-left: 0; pointer-events: none; font-size: 0.98rem; color: #ffffff; transition: opacity 0.37s .18s cubic-bezier(.25,.86,.62,.98), max-width 0.4s cubic-bezier(.65,.24,.54,.94), margin-left .37s cubic-bezier(.25,.86,.62,.98); transform: translateX(20px) scaleX(.6); }
+    .info-card.expanded .info-more { opacity: 1; max-width: 300px; margin-left: 16px; pointer-events: auto; transform: translateX(0px) scaleX(1); }
+    @media (max-width:900px) {
+        .cards-info { flex-direction: column; gap: 28px; }
+        .container-center { align-items: flex-start; }
+        .info-card, .info-card.expanded { width: 95vw; max-width: 430px; height: auto; overflow: visible; }
+        .info-more { max-width: 100vw; }
+    }
+    /* --- criadoras --- */
+
+    .creator-item {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* --- rodapé --- */
+
+.rodape {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #FFA500;
+    padding: 20px 40px;
+    position: relative;
+    width: 100%; /* Corrigido */
+    font-size: 12px;
+    box-sizing: border-box;
+    border-top: 3px solid #7b0f20; /* Exemplo de borda */
+}
+
+.logorodape img {
+    height: 80px; /* Ajuste conforme necessário */
+}
+
+.Instagram img {
+    height: 80px; /* Ajuste conforme necessário */
+    transition: transform 0.3s ease;
+}
+.Instagram img:hover{
+    transform: scale(1.1);
+
+}
+</style>
 
 </html>
